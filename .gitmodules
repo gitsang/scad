@@ -1,0 +1,6 @@
+[submodule "libraries/rugged-box-scad"]
+	path = libraries/rugged-box-scad
+	url = git@github.com:bforejt/rugged-box-scad.git
+[submodule "libraries/gridfinity-rebuilt-openscad"]
+	path = libraries/gridfinity-rebuilt-openscad
+	url = git@github.com:kennetek/gridfinity-rebuilt-openscad.git
