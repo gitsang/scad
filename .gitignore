@@ -2,3 +2,12 @@
 .pi
 export/
 
+
+# 根目录遗留的旧产物副本（项目内产物在 enclosure/a1mini/产物/）
+/产物/
+# Python 缓存 / 临时文件
+__pycache__/
+*.pyc
+*.echo
+# WorkBuddy 画布文件
+*.miora
